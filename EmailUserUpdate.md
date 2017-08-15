@@ -1,6 +1,15 @@
-Send email to the provided email address with the following information in the body of the email...
-***
-What type of Change: Add or Remove
-***
-Which 'group' it is for. Example: Selectmen, PublicWorks, TownClerk
->This can also be provided in the subject line of the email.
+## Send email to the provided email address with the following information in the body of the email...
+What type of Change: 
+>Add  
+>Remove  
+
+Which 'group' it is for. _This can also be provided in the subject line of the email._
+>Selectmen  
+>PublicWorks  
+>TownClerk  
+
+Information on user with 'what' the information is: _Name is the only one 'required'
+>name: Bob Smith  
+>email: Bob.Smith@gmail.com  
+>office: Member  
+>phone: 603-652-1234  
