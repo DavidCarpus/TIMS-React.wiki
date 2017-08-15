@@ -9,6 +9,8 @@ What type of information is this:
 ***
 The information's 'date' formatted as YYYY-MM-DD (2017-06-05)
 ***
+If you want it to 'expire': The date to expire on formatted as YYYY-MM-DD (2017-06-05)
+***
 Indicate if it should also be added to the home page or not
  * mainpage true
 ***
