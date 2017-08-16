@@ -4,11 +4,12 @@ What type of Change:
 >Remove  
 
 Which 'group' it is for. _This can also be provided in the subject line of the email._
+>BudgetCommittee  
 >Selectmen  
 >PublicWorks  
 >TownClerk  
 
-Information on user with 'what' the information is: _Name is the only one 'required'
+Information on user with 'what' the information is: _Name is the only one 'required'_
 >name: Bob Smith  
 >email: Bob.Smith@gmail.com  
 >office: Member  
