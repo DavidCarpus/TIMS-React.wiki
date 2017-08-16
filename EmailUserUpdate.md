@@ -14,3 +14,4 @@ Information on user with 'what' the information is: _Name is the only one 'requi
 >email: Bob.Smith@gmail.com  
 >office: Member  
 >phone: 603-652-1234  
+>term: 2017  
